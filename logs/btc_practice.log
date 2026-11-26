@@ -1,0 +1,114 @@
+=== BTC Regtest Practice — Second-hand Clothing Superstore (HuangChenxuan) ===
+Thu Nov 26 13:44:01 MST 2026
+Bitcoin Core starting
+--- create wallets: miner, buyer, seller ---
+wallet miner created
+wallet buyer created
+wallet seller created
+miner address: bcrt1qnultqqh85gu69hw8pnvvyrrgg8pxzee37mummf
+--- mine 101 blocks (coinbase matures) ---
+block height: 101
+miner balance: 50.00000000 BTC
+buyer address: bcrt1qgg4qlr5zym2mm5c5c06yx6xgn0wa0puhs9p0xd
+seller address: bcrt1qz38h3nqx6x8dewjkwnqqm3khcpeufau89tj6lj
+--- fund buyer with 2 BTC (clothing purchase budget) ---
+funding txid: 566bc182595a2a30686d42036b4beac111e9105685eb096de6f3e0964c22ffae
+buyer balance: 2.00000000 BTC
+--- buyer UTXO list (coin control view) ---
+[
+  {
+    "txid": "566bc182595a2a30686d42036b4beac111e9105685eb096de6f3e0964c22ffae",
+    "vout": 1,
+    "address": "bcrt1qgg4qlr5zym2mm5c5c06yx6xgn0wa0puhs9p0xd",
+    "label": "",
+    "scriptPubKey": "0014422a0f8e8226d5bdd314c3f44368c89bddd78797",
+    "amount": 2.00000000,
+    "confirmations": 1,
+    "spendable": true,
+    "solvable": true,
+    "desc": "wpkh([c4423465/84h/1h/0h/0/0]0304013a892239696d542b6500489dc524885ce3294596472df6d95ef32fc9af5e)#00nk3wzn",
+    "parent_descs": [
+      "wpkh(tpubD6NzVbkrYhZ4YUevtDe3bBUEwTs4f2BpGk6N92WEKqUJowC6TS2TgWNo7v98W25dHkkgFLyXj4LtzqJAJFssHG1bP3hT8wLrfC7884B2Nd4/84h/1h/0h/0/*)#guutglh2"
+    ],
+    "safe": true
+  }
+]
+--- buyer pays seller 0.35 BTC for a second-hand jacket ---
+payment txid: fb1877ff7ef8671d55df32b7a26cb0168d13417c161478871fbdcdc1df07b583
+seller balance: 0.35000000 BTC
+buyer balance after payment: 1.64997180 BTC
+--- create 2-of-3 multisig escrow address (buyer, seller, arbitrator) ---
+buyer xpub fingerprint path: c4423465 (descriptor-based wallet)
+multisig needs pubkeys - using descriptor multisig instead
+--- final chain state ---
+{
+  "chain": "regtest",
+  "blocks": 103,
+  "headers": 103,
+  "bestblockhash": "5c38533a9050a5ae9c28772a5463633b2720030fea6ca1346560ffea1d2207d7",
+  "difficulty": 4.656542373906925e-10,
+  "time": 1795725870,
+  "mediantime": 1795725868,
+  "verificationprogress": 1,
+  "initialblockdownload": false,
+  "chainwork": "00000000000000000000000000000000000000000000000000000000000000d0",
+  "size_on_disk": 31470,
+  "pruned": false,
+  "warnings": ""
+}
+Bitcoin Core stopping
+=== DONE ===
+
+=== 2-of-3 Multisig Escrow (buyer + seller + arbitrator) ===
+Bitcoin Core starting
+error code: -18
+error message:
+Requested wallet does not exist or is not loaded
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+error code: -5
+error message:
+Missing checksum
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+error code: -18
+error message:
+Requested wallet does not exist or is not loaded
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

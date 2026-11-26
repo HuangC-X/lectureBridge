@@ -1,0 +1,36 @@
+=== 2-of-3 Multisig Escrow — buyer + seller + arbitrator ===
+Thu Nov 26 13:44:46 MST 2026
+Error: Cannot obtain a lock on data directory /home/hatch/workspace/bsu2026/proof/btcdata/regtest. Bitcoin Core is probably already running.
+buyer pubkey: 0243f639e5380bccb1d523d7026e1417463d72fea7fcc99b550d94f6444409ac20
+seller pubkey: 02acbd39b8a5684c762dea5e42c2a67c7752653a7412767cbb943c15fbd2ef8474
+arbitrator pubkey: 02bf4a2648a5679272927d1d540a29ded16c21b19d6be5de4adca66c3972d0e186
+createmultisig 2-of-3 result:
+{
+  "address": "2NBYgTKv5JzrJXWvA76etpsj5jrNDExb6EL",
+  "redeemScript": "52210243f639e5380bccb1d523d7026e1417463d72fea7fcc99b550d94f6444409ac202102acbd39b8a5684c762dea5e42c2a67c7752653a7412767cbb943c15fbd2ef84742102bf4a2648a5679272927d1d540a29ded16c21b19d6be5de4adca66c3972d0e18653ae",
+  "descriptor": "sh(multi(2,0243f639e5380bccb1d523d7026e1417463d72fea7fcc99b550d94f6444409ac20,02acbd39b8a5684c762dea5e42c2a67c7752653a7412767cbb943c15fbd2ef8474,02bf4a2648a5679272927d1d540a29ded16c21b19d6be5de4adca66c3972d0e186))#46sxsq27"
+}
+escrow address: 2NBYgTKv5JzrJXWvA76etpsj5jrNDExb6EL
+escrow funding txid: a5ab99fea3acb8521bdf949108be28a6827c5e24e2e0e275c88f37ee6eb7cc6f
+escrow UTXO scan:
+{
+  "success": true,
+  "txouts": 107,
+  "height": 104,
+  "bestblock": "61f35c7a1145e710464e25ec882b9d3490e79d77bad7e7d4d76ebe8ea1bda0b0",
+  "unspents": [
+    {
+      "txid": "a5ab99fea3acb8521bdf949108be28a6827c5e24e2e0e275c88f37ee6eb7cc6f",
+      "vout": 1,
+      "scriptPubKey": "a914c8bf6daa33a71a7cab9ad545200c158c371cf3f887",
+      "desc": "addr(2NBYgTKv5JzrJXWvA76etpsj5jrNDExb6EL)#3szut4fl",
+      "amount": 0.50000000,
+      "coinbase": false,
+      "height": 104
+    }
+  ],
+  "total_amount": 0.50000000
+}
+buyer balance after escrow: 1.14994320 BTC
+Bitcoin Core stopping
+=== MULTISIG DONE ===

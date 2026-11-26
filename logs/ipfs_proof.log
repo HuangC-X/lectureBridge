@@ -1,0 +1,19 @@
+=== IPFS Pinning Proof — Monday Document ===
+Thu Nov 26 13:47:48 MST 2026
+--- add Monday document to IPFS ---
+CID: QmSL65cmMuAKURi5sZUzHSdELRSGgZvTi28u34DeE2Aoh6
+--- pin list ---
+QmSL65cmMuAKURi5sZUzHSdELRSGgZvTi28u34DeE2Aoh6 recursive
+--- verify content back from IPFS (first bytes) ---
+0000000   P   K 003 004
+0000004
+--- ipfs id ---
+{
+	"ID": "12D3KooWRj7HqZThMgjY5EfjkVPkXky6tRvdyp259eznYbKnTmLZ",
+	"PublicKey": "CAESIOxiQ7cBZd6nSiTaml891cEEdLbu8OZsQbOSP6n8EKS+",
+	"Addresses": null,
+	"AgentVersion": "kubo/0.32.1/",
+	"Protocols": null
+}
+
+=== IPFS DONE ===
