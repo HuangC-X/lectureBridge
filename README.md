@@ -2,6 +2,8 @@
 
 Name: HuangChenxuan
 
+> **Submission status (2026-12-27):** this file is still a draft. Every `[Screenshot N: …]` line is a text placeholder — no screenshot images are committed yet. Sections 1–7 only cover part of the Monday tasks; the remaining tasks are not written up yet. See the checklist at the end of this file before submitting.
+
 In this document I write the steps I follow in the software and websites.
 For every part I write: first I open, then I click, then I take a screenshot.
 The screenshot is my proof. Under every screenshot I write one or two sentences in my own words.
@@ -154,6 +156,8 @@ The contract sends the money to the seller and the page shows **Released**.
 
 My words: The escrow contract is the cashier in my shop. The buyer is safe before delivery, and the seller is safe after delivery.
 
+Note: the browser shop page used in these steps is not in this repository yet (only the deployment scripts and logs are here). The contract in `contracts/ClothingEscrow.sol` also has `cancelListing` (seller, before anyone pays), `openDispute` (buyer or seller, after payment) and `resolveDispute` (only the arbitrator set in the constructor), so a party who stops responding no longer locks the ETH forever.
+
 ## 7. IPFS — I pin my document
 
 First, I open IPFS Desktop.
@@ -170,3 +174,17 @@ My words: IPFS is good for my shop page and documents. If one server stops, the 
 In these steps I learn one main idea: first I check the state, then I act, then I check again.
 Polar shows me the network, Electrum shows me my coins, the explorer shows me the blocks, and the escrow contract shows me the trade state.
 For my second-hand clothing superstore, this is the trust system: escrow for money, multisig for disputes, Lightning for small fees, and IPFS for documents.
+
+## Before submission — missing items
+
+- [ ] Replace every `[Screenshot N: …]` placeholder with the real screenshot image and number the figures.
+- [ ] Write up the Monday tasks that are not covered by sections 1–7.
+- [ ] Add the browser storefront page (Connect Wallet / List item / Pay escrow / Mark shipped / Confirm delivery) to the repository, or link to it.
+- [ ] Add a build setup (Foundry `foundry.toml` or Hardhat config + `package.json`) so `contracts/ClothingEscrow.sol` can be compiled from a clean clone, plus at least one test for the escrow happy path and the dispute path.
+- [ ] Add the missing logs for the sections that describe steps without a log file, and fix the Electrum vs Bitcoin Core mismatch in section 2.
+- [ ] Add clickable proof links (txids, addresses, IPFS CID, commit URLs) next to the relevant steps.
+- [ ] Confirm the submission link is the correct, own document rather than a read-only document owned by someone else.
+
+## License
+
+MIT (see `LICENSE`). The escrow contract `contracts/ClothingEscrow.sol` is built on the steps in this document.
